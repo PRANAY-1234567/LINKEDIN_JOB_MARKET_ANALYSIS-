@@ -185,3 +185,4 @@ GROUP BY s.skill_name
 HAVING job_count >= 2
 ORDER BY avg_median_salary DESC
 LIMIT 10;
+
