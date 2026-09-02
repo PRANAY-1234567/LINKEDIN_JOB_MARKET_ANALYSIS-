@@ -9,7 +9,6 @@ The project demonstrates a complete analytics workflow — from **raw CSV files 
 ## 📌 Project Overview
 
 The objective of this project is to answer practical business questions about the Data Analyst job market using a real-world LinkedIn job postings dataset.
-
 The raw dataset contained several data-quality challenges, including:
 
 * Encoding and delimiter issues
