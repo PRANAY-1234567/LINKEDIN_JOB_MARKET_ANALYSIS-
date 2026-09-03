@@ -410,6 +410,7 @@ It demonstrates the ability to:
 🎓 B.E. Electronics & Telecommunication Engineering
 
 🔗 **LinkedIn:** [www.linkedin.com/in/pranayjadhao](https://www.linkedin.com/in/pranayjadhao)
+
 💻 **GitHub:** [github.com/PRANAY-1234567](https://github.com/PRANAY-1234567)
 
 ---
