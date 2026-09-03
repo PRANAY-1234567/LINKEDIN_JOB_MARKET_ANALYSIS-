@@ -95,6 +95,7 @@ The Power BI dashboard provides an interactive view of the Data Analyst job mark
 The `.pbix` file is not included directly in this repository because it exceeds GitHub's **100 MB file-size limit**.
 
 **Download the Power BI file:**
+
 [Add your Google Drive / OneDrive link here]
 
 > After downloading the `.pbix` file, connect Power BI Desktop to the local MySQL database used in this project.
