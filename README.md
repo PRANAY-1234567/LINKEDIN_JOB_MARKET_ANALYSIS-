@@ -291,6 +291,7 @@ SQL Analysis
 Business Insights
       ↓
 Power BI Dashboard
+
 ```
 
 This workflow demonstrates practical experience with:
