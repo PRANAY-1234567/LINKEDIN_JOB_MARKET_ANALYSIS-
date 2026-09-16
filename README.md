@@ -2,7 +2,6 @@
 
 An end-to-end data analytics project analyzing **123,849 LinkedIn job postings** to understand the Data Analyst job market, including **skill demand, salaries, hiring companies, industries, locations, experience levels, and work arrangements**.
 
-
 The project demonstrates a complete analytics workflow — from **raw CSV files and data-quality issues to a cleaned relational MySQL database, SQL analysis, and an interactive Power BI dashboard**.
 
 ---
