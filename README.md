@@ -420,3 +420,4 @@ It demonstrates the ability to:
 ## ⭐ If you find this project useful
 
 Feel free to **star ⭐ the repository** and explore the SQL scripts, documentation, and dashboard.
+
