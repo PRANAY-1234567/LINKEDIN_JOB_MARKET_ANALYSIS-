@@ -1,6 +1,5 @@
 # 📊 Data Analyst Job Market Analysis — SQL & Power BI
 
-
 An end-to-end data analytics project analyzing **123,849 LinkedIn job postings** to understand the Data Analyst job market, including **skill demand, salaries, hiring companies, industries, locations, experience levels, and work arrangements**.
 
 
